@@ -13,6 +13,8 @@ I'm a self-taught technology enthusiast with a passion for digital transformatio
 - 🧩 System Design & Integration
 - 🚀 Digital Transformation
 - 🔬 Research, Experimentation & Innovation
+- intelligent security
+- digitalization
 
 My journey into technology is driven by curiosity, passion, and continuous learning rather than formal technical education.
 
